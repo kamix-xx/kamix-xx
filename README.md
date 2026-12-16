@@ -37,16 +37,14 @@
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white) ![RawTherapee](https://img.shields.io/badge/RawTherapee-2E5A88?style=for-the-badge&logo=rawtherapee&logoColor=white) ![Canon](https://img.shields.io/badge/Canon-BC0024?style=for-the-badge&logo=canon&logoColor=white)
 
 </div>
----
-
 
 ---
 
 ### 📊 Statystyki GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TWOJ-LOGIN-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TWOJ-LOGIN-GITHUB&layout=compact&langs_count=6&theme=tokyonight"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kamix-xx-GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamix-xx-GITHUB&layout=compact&langs_count=6&theme=tokyonight"/>
 </div>
 
 ---
