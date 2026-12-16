@@ -37,7 +37,7 @@
 **Embedded & Automotive (VAG)**<br>
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white) ![CAN Bus](https://img.shields.io/badge/CAN_Bus-2C3E50?style=for-the-badge&logo=arduino&logoColor=white) ![VCDS / ODIS](https://img.shields.io/badge/VAG_Diagnostics_(VCDS)-001E50?style=for-the-badge&logo=volkswagen&logoColor=white)
 
-**Foto & Wideo**<br>
+**Foto & Video**<br>
 ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=for-the-badge&logo=davinciresolve&logoColor=white) ![RawTherapee](https://img.shields.io/badge/RawTherapee-2E5A88?style=for-the-badge&logo=rawtherapee&logoColor=white) ![Canon](https://img.shields.io/badge/Canon-BC0024?style=for-the-badge&logo=canon&logoColor=white)
 
 </div>
